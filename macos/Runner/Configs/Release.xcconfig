@@ -1,0 +1,6 @@
+#include "../../Flutter/Flutter-Release.xcconfig"
+#include "Warnings.xcconfig"
+
+// Single native arch avoids lipo -verify_arch multi-arch failure on recent macOS SDKs.
+ARCHS = arm64
+ONLY_ACTIVE_ARCH = YES
